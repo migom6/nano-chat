@@ -1,0 +1,41 @@
+{
+    "name": "socket-io-chat-library",
+    "version": "0.0.1",
+    "description": "A reusable chat server library using Socket.IO and Drizzle ORM",
+    "main": "dist/index.js",
+    "module": "dist/index.mjs",
+    "types": "dist/index.d.ts",
+    "scripts": {
+        "build": "tsup",
+        "dev": "tsup --watch",
+        "test": "vitest",
+        "lint": "tsc --noEmit"
+    },
+    "peerDependencies": {
+        "drizzle-orm": "^0.30.0",
+        "socket.io": "^4.7.0"
+    },
+    "dependencies": {
+        "pg": "^8.11.0"
+    },
+    "devDependencies": {
+        "@types/node": "^20.0.0",
+        "@types/pg": "^8.11.0",
+        "dotenv": "^17.2.3",
+        "drizzle-kit": "^0.20.0",
+        "drizzle-orm": "^0.30.0",
+        "socket.io": "^4.7.0",
+        "socket.io-client": "^4.8.1",
+        "tsup": "^8.0.0",
+        "typescript": "^5.3.0",
+        "vitest": "^4.0.14"
+    },
+    "keywords": [
+        "chat",
+        "socket.io",
+        "drizzle",
+        "postgres"
+    ],
+    "author": "",
+    "license": "ISC"
+}
